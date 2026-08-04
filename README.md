@@ -1,4 +1,4 @@
-# 0rji-happiness-portfolio<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
@@ -304,7 +304,7 @@
     <p>Ready to reclaim your time? Send me a message and let's discuss how I can support your business.</p>
     <div class="contact-btns">
       <a href="mailto: happyorjiuka@gmail.com" class="email-btn">✉️ Email Me</a>
-      <a href="#" class="book-btn">📅 Book a Call</a>+2348152590675
+      <a href="#" class="book-btn"> happyorjiuka@gmail.com📅 Book a Call</a>+2348152590675
     </div>
     <div class="socials">
       <a href="#">💼 LinkedIn www.linkedin.com/in/orji-happiness-47a9a2141
